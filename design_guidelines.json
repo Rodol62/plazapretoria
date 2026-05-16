@@ -1,0 +1,118 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy) - Modified for Luxury Editorial (Italian Fine Dining)",
+  "design_philosophy": "A high-end, editorial-style restaurant showcase evoking the historic elegance of Piazza Pretoria in Palermo, Sicily. Avoids tech-heavy 'AI slop' by utilizing deep, warm Mediterranean colors (Terracotta, Olive, Bone White), classic serif typography, and asymmetrical, single-subject photography layouts. The admin dashboard contrasts this with a clean, functional 'Swiss/Technical' grid approach.",
+  "typography": {
+    "fonts": {
+      "headings": "Cormorant Garamond",
+      "body": "Outfit",
+      "accents": "Outfit"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tighter font-light",
+      "h2": "text-4xl sm:text-5xl tracking-tight font-medium",
+      "h3": "text-2xl sm:text-3xl font-normal",
+      "body": "text-base leading-relaxed font-light",
+      "labels": "text-xs tracking-[0.2em] uppercase font-medium"
+    },
+    "rules": [
+      "No Inter or generic sans-serifs for headings.",
+      "Use thin, elegant weights (font-light, font-medium) for Cormorant Garamond.",
+      "Vary headline sizes with fluid scaling, max text-6xl for hero."
+    ]
+  },
+  "color_palette": {
+    "backgrounds": {
+      "primary": "#F9F6F0",
+      "secondary": "#EFEBE0",
+      "dark_accent": "#1A1C19"
+    },
+    "text": {
+      "primary": "#1A1C19",
+      "secondary": "#4A4D46",
+      "light_on_dark": "#F9F6F0"
+    },
+    "accents": {
+      "terracotta": "#B85C38",
+      "olive": "#4A5D23",
+      "marble_gold": "#C89933"
+    },
+    "rules": [
+      "Background is always a warm bone/creamy white to simulate ancient marble/stucco.",
+      "Text should be a very deep charcoal/olive, never pure black.",
+      "Use terracotta and olive sparingly for CTA buttons and subtle borders."
+    ]
+  },
+  "layout_strategy": {
+    "spacing": "Generous Spacing Philosophy. Use p-8 to p-24 for section paddings. Let the food photography breathe.",
+    "marketing_site": {
+      "hero": "Asymmetric layout. Large single-subject imagery (pizza or interior) overlapping with the main typography. Max overlay opacity bg-black/30 if text is on image, but prefer placing text on the solid #F9F6F0 background alongside the image.",
+      "gallery": "Mode A: The 'Tetris' Grid (Asymmetrical bento). Use gap-8, span columns unevenly. Do not make perfect square grids.",
+      "menu": "Grid borders approach or an editorial list format reminiscent of a high-end printed menu.",
+      "marquee": "Option A: The 'Editorial Ribbon'. Slow drift, uppercase serif font, pale background with dark earthy text (e.g., • PIZZERIA • PALERMO • RISTORANTE •)."
+    },
+    "admin_dashboard": {
+      "layout": "Mode B: The 'Control Room' Grid. Dense, structured, strict hierarchy.",
+      "style": "Flat backgrounds, 1px subtle borders (border-stone-200), max 8px border-radius. No heavy shadows."
+    }
+  },
+  "components": {
+    "marketing": {
+      "structure": "Pure HTML/Tailwind. Do NOT use Shadcn layout components here (like Card). Use raw div, section, span for creative asymmetry.",
+      "forms": "Use Shadcn Form/Input components for the Contact form, but heavily customize to remove the 'SaaS' look. Use 1px border-b only (underlined inputs) for an editorial feel."
+    },
+    "admin": {
+      "structure": "Shadcn UI components strictly (Table, Button, Input, Dialog, Tabs, Card). Keep the aesthetic clean and functional."
+    }
+  },
+  "interactions": {
+    "hover_states": "Images scale up slightly (scale-105) inside a hidden overflow container. Buttons shift background color to a darker hue with a subtle lift (-translate-y-1).",
+    "transitions": "Use 'transition-all duration-300 ease-out'.",
+    "accessibility": "Ensure high contrast on text. Forms must have visible focus states (ring-1 ring-olive/50)."
+  },
+  "images": {
+    "hero": [
+      {
+        "url": "https://images.pexels.com/photos/36430040/pexels-photo-36430040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "hero",
+        "description": "Wood-fired oven pizza baking to crispy perfection, used for the main hero visual."
+      }
+    ],
+    "about": [
+      {
+        "url": "https://images.pexels.com/photos/37550682/pexels-photo-37550682.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "about_history",
+        "description": "Stunning view of the historic Piazza Pretoria fountain, connecting the restaurant to its namesake."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1713375094006-5a0d705a2c8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwaXRhbGlhbiUyMHJlc3RhdXJhbnQlMjBpbnRlcmlvciUyMHdhcm18ZW58MHx8fHwxNzc4NjQ1NzgzfDA&ixlib=rb-4.1.0&q=85",
+        "category": "about_interior",
+        "description": "Elegant, dimly lit restaurant interior setting the mood."
+      }
+    ],
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1765652584214-ab9167622c8d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwxfHxuZWFwb2xpdGFuJTIwcGl6emElMjB3b29kJTIwZmlyZWQlMjBvdmVufGVufDB8fHx8MTc3ODY0NTc4M3ww&ixlib=rb-4.1.0&q=85",
+        "category": "gallery_food",
+        "description": "Wood fired neapolitan pizza."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1544378730-8b5104b18790?crop=entropy&cs=srgb&fm=jpg&ixid=M3w7NTY2NzB8MHwxfHNlYXJjaHwyfHxmcmVzaCUyMG1lZGl0ZXJyYW5lYW4lMjBwYXN0YSUyMGRpc2h8ZW58MHx8fHwxNzc4NjQ1ODA0fDA&ixlib=rb-4.1.0&q=85",
+        "category": "gallery_food",
+        "description": "Fresh mediterranean pasta."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1556763926-f4f7e876b03c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwzfHxuZWFwb2xpdGFuJTIwcGl6emElMjB3b29kJTIwZmlyZWQlMjBvdmVufGVufDB8fHx8MTc3ODY0NTc4M3ww&ixlib=rb-4.1.0&q=85",
+        "category": "gallery_vibe",
+        "description": "Man near the wood-fired oven."
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Build the marketing site as a high-end editorial experience, ignoring generic SaaS layouts.",
+    "Implement the public pages: Hero, About (Story), Menu, Gallery, and Contact.",
+    "Implement a separate Admin route (/admin) that includes a Login view and a Dashboard with tabs/sections for managing Menu (CRUD), Gallery, and viewing Messages.",
+    "Ensure all fonts are loaded properly via Google Fonts or standard imports.",
+    "Add 'data-testid' attributes to all interactive elements for robust testing."
+  ]
+}
